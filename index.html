@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GALFF — Clothing, Clifton</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@500;700;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <div class="nav-inner">
+    <a href="#" class="logo">GALFF</a>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#collection">Collection</a></li>
+        <li><a href="#owner">The Tailor</a></li>
+        <li><a href="#visit">Visit</a></li>
+      </ul>
+    </nav>
+    <div class="nav-right">
+      <button class="cart-btn" id="cartBtn">Bag <span class="cart-count" id="cartCount">0</span></button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-inner">
+    <span class="eyebrow">Clifton, Karachi</span>
+    <h1 class="hero-title">GALFF</h1>
+    <p class="hero-sub">Tailored fits and everyday staples, cut for how you actually move.</p>
+    <a href="#collection" class="btn">View Collection</a>
+  </div>
+  <div class="marquee">
+    <div class="marquee-track">
+      <span>GALFF — CUT IN CLIFTON — MADE TO WEAR — GALFF — CUT IN CLIFTON — MADE TO WEAR — </span>
+      <span>GALFF — CUT IN CLIFTON — MADE TO WEAR — GALFF — CUT IN CLIFTON — MADE TO WEAR — </span>
+    </div>
+  </div>
+</section>
+
+<section class="collection" id="collection">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">The Rack</span>
+      <h2>This season's lineup</h2>
+      <p>Eight pieces, ready to wear on repeat.</p>
+    </div>
+    <div class="look-grid" id="lookGrid">
+
+      <div class="look-card reveal">
+        <span class="look-number">No. 01</span>
+        <div class="garment-photo"><img src="./dres1.webp" alt="Noir Bloom Suit" loading="lazy"></div>
+        <h3>Noir Bloom Suit</h3>
+        <p class="desc">Black floral print, three-piece with chiffon dupatta.</p>
+        <div class="look-foot">
+          <span class="price">Rs. 3,200</span>
+          <button class="add-btn" data-name="Noir Bloom Suit">Add to Bag</button>
+        </div>
+      </div>
+
+      <div class="look-card reveal">
+        <span class="look-number">No. 02</span>
+        <div class="garment-photo"><img src="./dres2.jpg" alt="Blush Embroidered Suit" loading="lazy"></div>
+        <h3>Blush Embroidered Suit</h3>
+        <p class="desc">Pink chiffon, floral embroidery with lace tassels.</p>
+        <div class="look-foot">
+          <span class="price">Rs. 4,600</span>
+          <button class="add-btn" data-name="Blush Embroidered Suit">Add to Bag</button>
+        </div>
+      </div>
+
+      <div class="look-card reveal">
+        <span class="look-number">No. 03</span>
+        <div class="garment-photo"><img src="./dres3.jpg" alt="Onyx Jacket Suit" loading="lazy"></div>
+        <h3>Onyx Jacket Suit</h3>
+        <p class="desc">Black &amp; beige embroidered jacket-style, printed dupatta.</p>
+        <div class="look-foot">
+          <span class="price">Rs. 5,100</span>
+          <button class="add-btn" data-name="Onyx Jacket Suit">Add to Bag</button>
+        </div>
+      </div>
+
+      <div class="look-card reveal">
+        <span class="look-number">No. 04</span>
+        <div class="garment-photo"><img src="./dres4.jpg" alt="Palm Garden Suit" loading="lazy"></div>
+        <h3>Palm Garden Suit</h3>
+        <p class="desc">Green floral print, scalloped lace hem.</p>
+        <div class="look-foot">
+          <span class="price">Rs. 3,600</span>
+          <button class="add-btn" data-name="Palm Garden Suit">Add to Bag</button>
+        </div>
+      </div>
+
+      <div class="look-card reveal">
+        <span class="look-number">No. 05</span>
+        <div class="garment-photo"><img src="./dres5.jpg" alt="Mauve Schiffli Suit" loading="lazy"></div>
+        <h3>Mauve Schiffli Suit</h3>
+        <p class="desc">Rose-mauve cutwork, hand-finished detailing.</p>
+        <div class="look-foot">
+          <span class="price">Rs. 4,200</span>
+          <button class="add-btn" data-name="Mauve Schiffli Suit">Add to Bag</button>
+        </div>
+      </div>
+
+      <div class="look-card reveal">
+        <span class="look-number">No. 06</span>
+        <div class="garment-photo"><img src="./dres6 (1).jpg" alt="Ivory Lace Suit" loading="lazy"></div>
+        <h3>Ivory Lace Suit</h3>
+        <p class="desc">Ivory cutwork with pastel embroidery, beaded hem.</p>
+        <div class="look-foot">
+          <span class="price">Rs. 6,800</span>
+          <button class="add-btn" data-name="Ivory Lace Suit">Add to Bag</button>
+        </div>
+      </div>
+
+      <div class="look-card reveal">
+        <span class="look-number">No. 07</span>
+        <div class="garment-photo"><img src="./d.jpg" alt="Rosewood Baroque Suit" loading="lazy"></div>
+        <h3>Rosewood Baroque Suit</h3>
+        <p class="desc">Pink net, pearl and sequin embellished.</p>
+        <div class="look-foot">
+          <span class="price">Rs. 5,900</span>
+          <button class="add-btn" data-name="Rosewood Baroque Suit">Add to Bag</button>
+        </div>
+      </div>
+
+      <div class="look-card reveal">
+        <span class="look-number">No. 08</span>
+        <div class="garment-photo"><img src="./d1.jpg" alt="Teal Regal Suit" loading="lazy"></div>
+        <h3>Teal Regal Suit</h3>
+        <p class="desc">Teal embroidered, richly detailed dupatta.</p>
+        <div class="look-foot">
+          <span class="price">Rs. 6,200</span>
+          <button class="add-btn" data-name="Teal Regal Suit">Add to Bag</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="owner" id="owner">
+  <div class="wrap owner-grid">
+    <div class="owner-card reveal">
+      <span class="tag-number">No. 01</span>
+      <h3>Rameez Arfeen</h3>
+      <span class="role">Owner &amp; Founder</span>
+      <p>Every piece at GALFF passes through Rameez's hands before it reaches the rack — fit checked, stitch checked, fabric checked. The shop runs the way he runs a fitting: nothing leaves until it's right.</p>
+    </div>
+    <div class="owner-copy reveal">
+      <span class="eyebrow">Behind the Rack</span>
+      <h2>A shop built on fit, not trend.</h2>
+      <p>GALFF opened in Clifton with a simple brief: clothes that fit properly, in fabrics worth keeping. No shortcuts on stitching, no filler pieces — just a rack you can shop end to end.</p>
+      <p>Rameez still takes most of the fittings himself, which is why regulars come back for the same size twice.</p>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap visit-grid">
+    <div class="reveal">
+      <span class="eyebrow">Visit the Shop</span>
+      <h2>Come try it on</h2>
+      <div class="info-row">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#EFE9DE" stroke-width="1.8"><path d="M12 21s-7-7.2-7-12a7 7 0 0 1 14 0c0 4.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.4"/></svg></div>
+        <div><h4>Address</h4><p>Clifton, Karachi</p></div>
+      </div>
+      <div class="info-row">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#EFE9DE" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
+        <div><h4>Shop Hours</h4><p>Daily, 12:00 PM – 10:00 PM</p></div>
+      </div>
+      <div class="info-row">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#EFE9DE" stroke-width="1.8"><path d="M4 4h16v4l-6 6v6l-4-2v-4l-6-6z"/></svg></div>
+        <div><h4>Owner</h4><p>Rameez Arfeen</p></div>
+      </div>
+      <div class="info-row">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#EFE9DE" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="0.6" fill="#EFE9DE"/></svg></div>
+        <div><h4>Instagram</h4><p>@rameezcollection08</p></div>
+      </div>
+      <div class="info-row">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#EFE9DE" stroke-width="1.8"><path d="M4 3h4l2 5-2.5 1.5a11 11 0 0 0 5 5L14 12l5 2v4a2 2 0 0 1-2 2C9.5 20 4 14.5 4 7a2 2 0 0 1 2-2z"/></svg></div>
+        <div><h4>Phone</h4><p>0347 2894034</p></div>
+      </div>
+    </div>
+    <form class="contact-form reveal" id="contactForm">
+      <div class="form-row">
+        <label for="name">Name</label>
+        <input type="text" id="name" required placeholder="Your name">
+      </div>
+      <div class="form-row">
+        <label for="email">Email</label>
+        <input type="email" id="email" required placeholder="you@example.com">
+      </div>
+      <div class="form-row">
+        <label for="message">Message</label>
+        <textarea id="message" required placeholder="Ask about sizing, stock, or a custom fit..."></textarea>
+      </div>
+      <button type="submit" class="btn btn-outline" style="width:100%; justify-content:center;">Send Message</button>
+      <p class="form-msg" id="formMsg"></p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap footer-inner">
+    <a href="#" class="logo">GALFF</a>
+    <div class="footer-links">
+      <a href="#home">Home</a>
+      <a href="#collection">Collection</a>
+      <a href="#owner">The Tailor</a>
+      <a href="#visit">Visit</a>
+    </div>
+  </div>
+  <p class="footer-bottom">© 2026 GALFF Clothing. Clifton — Owner: Rameez Arfeen — Instagram: @rameezcollection08 — 0347 2894034</p>
+</footer>
+
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
+
+ <script src="app.js"></script>
+</body>
+</html>
